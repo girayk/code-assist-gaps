@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug or false positive in code-assist
+    url: https://github.com/girayk/code-assist/issues/new/choose
+    about: Report an engine, CLI, or Claude Code plugin bug.
+  - name: Pack request or pack bug
+    url: https://github.com/girayk/code-assist-packs/issues/new/choose
+    about: Request a new pack or report an issue with an existing pack rule.

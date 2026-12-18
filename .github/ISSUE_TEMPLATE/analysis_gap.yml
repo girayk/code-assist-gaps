@@ -1,0 +1,30 @@
+name: Analysis gap ([GAP])
+description: Share a sanitized static analysis gap / unknown outcome from code-assist.
+labels: ["analysis-gap"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please strip all secrets, internal URLs, private paths, and proprietary code before submitting.
+  - type: input
+    id: rule
+    attributes:
+      label: Rule ID & version
+      placeholder: "e.g. REACT-DOM-003 (code-assist 0.1.0, packs v2026.12.18.10)"
+    validations:
+      required: true
+  - type: input
+    id: reason
+    attributes:
+      label: Gap reason
+      placeholder: "e.g. Unresolved argument of react-dom#createPortal"
+    validations:
+      required: true
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Minimal anonymized snippet
+      description: One line or the smallest synthetic snippet reproducing the gap.
+      render: typescript
+    validations:
+      required: true
